@@ -1,11 +1,21 @@
 manifest:
   remotes:
-    - name: SplittedSpace
+    - name: zmkfirmware
+      url-base: https://github.com/zmkfirmware
+    - name: splittedspace
       url-base: https://github.com/SplittedSpace
+
   projects:
-    - name: zmk-firmware
-      remote: SplittedSpace
-      revision: main
+    - name: zmk
+      remote: zmkfirmware
+      revision: v0.3-branch
       import: app/west.yml
+    - name: zmk-feature-splittedspace
+      remote: splittedspace
+      revision: main
+    - name: zmk-keyboards-splittedspace
+      remote: splittedspace
+      revision: main
+
   self:
     path: config
